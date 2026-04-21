@@ -1,0 +1,38 @@
+site_name: Scrabble3D
+nav:
+  - Home: index.md
+  - Installation: installation/setup.md
+  - Gameplay:
+    - General: gameplay/gameplay.md
+    - User Interface: gameplay/ui.md
+    - Variants: gameplay/variants.md
+    - Word Search: gameplay/wordsearch.md
+    - Network Mode: gameplay/network.md
+  - Configuration:
+    - Board: configuration/board.md
+    - Letter: configuration/letters.md
+    - Word Check Mode: configuration/wordcheckmode.md
+    - Time Control: configuration/timecontrol.md
+    - Rules: configuration/rules.md
+    - Dictionary: configuration/dictionary.md
+    - Localization: configuration/localization.md
+theme:
+  name: material
+  palette:
+    primary: green
+# Plugin configuration
+plugins:
+  - search
+  - i18n:
+      default_language: en
+      languages:
+        - locale: en
+          name: English
+          build: true
+          default: true
+        - locale: de
+          name: Deutsch
+          build: true
+        - locale: fr
+          name: French
+          build: true

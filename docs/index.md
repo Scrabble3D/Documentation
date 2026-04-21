@@ -1,0 +1,10 @@
+# Scrabble
+![Main page](assets/UI_2D.png){align=left}
+Scrabble is a board game with the goal to place letters on the board like in crosswords. Up to four players can participate in a game. Every player gets a limited number of letters (usually 7 or 8) per move and tries to compose a word using these letters with the prerequisite to connect with at least one existing word on the board. The scoring depends on the letters (rare letters earn more points) and the premium fields that multiply either the value of a letter or the whole word. The player with most points wins the game when no letter is left (or cannot be placed anymore).
+# 3D
+Scrabble3D extends the conventional idea of Scrabble by adding THE third dimension. You do not only play from left to right or top to bottom but as well 'into the depth' that means in front or back of tiles. Scrabble3D has more fields and uses therefore a larger letter set. Compared to the classic game, the major focus is on the search for valid and precious combinations, especially when the cube gets filled with tiles.
+![New Game](assets/Scrabble3D_animated.webp){ align=right }
+# Configurability
+Of course classic games using a 15x15 fields or Superscrabble with 21x21 squares can be played too, and you may configure any board yourself. Aim of the program is to provide as much flexibility as possible: you can configure letter set, dictionary, localization, and design in various aspects. Furthermore, Scrabble3D offers diverse option according regional tournament rules as well as some advanced and complete new features like CLABBERS, Cambio Secco, or the What-If variant.
+# Network games
+You can play against the computer, local players or via the Internet. It is also possible to connect to a game server to find other players from all over the world and obtain a rating. Games can be run asynchronous on the game server, meaning you play time-shifted and make your moves when ever you want. Running games can be kibitzed, that means observed, and you can chat with other players. 
