@@ -1,4 +1,4 @@
-![Main page](/assets/UI_2D.png)
+![Main page](../assets/UI_2D.png)
 
 # Main menu
 
@@ -13,9 +13,9 @@ All program functions are controlled by the main menu. It contains of the follow
 |              | Connect to Game Server       |
 
 # Toolbar
-| ![](/assets/newgame.png) | ![](/assets/nextplayer.png) | ![](/assets/challenge.png) | ![](/assets/wheelchair.png) | ![](/assets/iterate.png) | ![](/assets/netw_connect.png) |
+| ![](../assets/newgame.png) | ![](../assets/nextplayer.png) | ![](../assets/challenge.png) | ![](../assets/wheelchair.png) | ![](../assets/iterate.png) | ![](../assets/netw_connect.png) |
 | - | - | - | - | - | - |
-| [New Game](gameplay/newgame.md) | Next Player | Object Placed Word | Compute Move | Iterate through found words | Connect to Game Server |
+| New Game | Next Player | Object Placed Word | Compute Move | Iterate through found words | Connect to Game Server |
 
 Depending on the program state some items might be disabled. For example, as long a game has not been started the computer will not be able to calculate a move, of course.
 

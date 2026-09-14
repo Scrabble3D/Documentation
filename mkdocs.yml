@@ -36,3 +36,6 @@ plugins:
         - locale: fr
           name: French
           build: true
+markdown_extensions:
+  - admonition
+  - pymdownx.details
