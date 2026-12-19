@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -685,6 +685,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Challenge">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#options" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Options
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clabbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLABBERS
+      
+    </span>
+  </a>
+  
 </li>
       
     </ul>
@@ -872,6 +900,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Challenge">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#options" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Options
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clabbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLABBERS
+      
+    </span>
+  </a>
+  
 </li>
       
     </ul>
@@ -892,11 +948,31 @@
 
 
 <h1 id="word-check-mode">Word Check Mode</h1>
+<p><img alt="Main page" src="/assets/config_wordcheckmode.png" /></p>
+<p>During the game it might happen that unknown words are placed. Scrabble3D offers three alternatives to check words beginning with a simple game for training purpose up to tournament rules. In any case the validation is done first by the computer based on the dictionary; unknown words are not necessarily invalid. It might be unknown for the computer because it's a very long word and therefore not in the dictionary, for example. And therefore the word can be confirmed anyway after the first check. </p>
 <h2 id="takeback">Takeback</h2>
+<p>If you activate the option Takeback, the current player is informed in case of unknown words. She decides to place another word or to continue with the poll.</p>
 <h2 id="poll">Poll</h2>
+<p>First it is checked if the dictionaries of all connected players contain the placed word as well as every connected words (in local games it's of course just one dictionary). In case a word is not found in one dictionary, the move is going to be confirmed in a poll. That means all players decide about the validity. If all players confirm the placed words it is treated as valid, but if only one disagrees the move is rejected.</p>
 <h2 id="challenge">Challenge</h2>
-<h1 id="options">Options</h1>
+<p>The move needs to be challenged manually by one player to start the verification, which runs as a poll then. You cannot change your move. This poll makes a lot more sense in network games.</p>
+<p>The validation is not done automatically in tournaments. You rather have a certain period (usually a few seconds) to object the move and to start the validation procedure. In Scrabble3D this is done by clicking the toolbar button "Object Placed Word" (you can use also the menu). The procedure then runs as poll- first the check is done silently and only if a word is unknown the confirmation poll is started.</p>
+<h3 id="options">Options</h3>
+<p>The options allow fine-tuning the challenge in terms of </p>
+<ul>
+<li>"Period" how much time the other players have to object a move, </li>
+<li>"Penalty" how many points are deducted from the player who challenged a valid word, and otherwise </li>
+<li>"Bonus" what bonus she receives if the word was legimately challenged.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The computer never challenges a placed word.</p>
+</div>
 <h2 id="clabbers">CLABBERS</h2>
+<details>
+<summary>This option has not yet been implemented in version 4</summary>
+<p>CLABBERS, an anagram of SCRABBLE, allows to play words with scrambled letters. The validity check tests not only the word itself but as well any permutation of letters. In real games the player has to specify which word is constituted by the anagram - this does not apply here. The increased ability to play parallel to pre-existing words makes for much higher scores.</p>
+</details>
 
 
 
@@ -946,10 +1022,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

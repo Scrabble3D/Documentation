@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -713,6 +713,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Per Game">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#penalty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Penalty
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -872,6 +889,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Per Game">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#penalty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Penalty
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -892,12 +926,23 @@
 
 
 <h1 id="time-control">Time Control</h1>
+<p><img alt="Main page" src="/assets/config_timecontrol.png" />
+A couple of modes for time control are available in Scrabble3D. In case of limit per game you can choose as well how to proceed after timeout.</p>
+<p>All specification is done in hours:minutes:seconds (hh:mm:ss). Changes will be applied to the next game. </p>
 <h2 id="no-limit">No Limit</h2>
+<p>Select the "No Limit" option if you do not want to have any limitation how much time a move or the total game may take.</p>
 <h2 id="per-move">Per Move</h2>
+<p>If you decide to limit the time per move, each player has only as much time per move as specified. If a player runs out of time, the move is finished with the currently placed tiles. In this case you cannot correct the move even if the word check mode is <a href="../wordcheckmode/#takeback">Takeback</a>. Misplaced tiles as well as unknown words lead to an invalid move. </p>
 <h2 id="per-game">Per Game</h2>
-<h1 id="penalty">Penalty</h1>
-<h2 id="game-ends-on-timeout">Game ends on timeout</h2>
-<h2 id="penalty-on-timeout">Penalty on timeout</h2>
+<p>With a limitation per game, you define the maximum time of the game. <span style="color:red"> The value applies to the total time, that means it is equally split over players.</span> For instance, if you run a game with two players and set the limit to 02:00:00 (two hours), every player will have up to one hour to play. </p>
+<h3 id="penalty">Penalty</h3>
+<p>In case of limitation per move the next player function is executed automatically on a time out. Thereby the move is finished and placed tiles are checked for validity. For a limitation per game some options are available: </p>
+<p><strong>Game ends on timeout</strong></p>
+<p>The player who has run out of time will 'pass' automatically. She will be asked in polls, but cannot place or exchange tiles. However, the auto pass function works in asynchronous games only when the player loads the game. </p>
+<p><strong>Penalty on timeout</strong></p>
+<p>Some tournament rules stipulate a penalty in form of deducted points for every minute. Of course this feature is only available if the player has enough points. Furthermore it is often limited to a certain number of repeated time-outs. Otherwise the auto pass function comes into play. The game applies the penalty automatically, you will get just a short information. The British and American tournament rules allow up to 10 additional minutes, every one costs 10 points. </p>
+<p><strong>Game lost after final time out</strong></p>
+<p>You can decide whether or not a player who runs finally out of time can still win the game if she has gathered a high scoring, or if she forfeits the game. If you check this option (which is the standard in English tournaments), and the 10 additional minutes are expired, the score is zeroed. And of course this player will auto pass now. </p>
 
 
 
@@ -947,10 +992,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
