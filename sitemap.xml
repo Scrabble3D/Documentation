@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>None./</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="None"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/"/>
@@ -10,7 +10,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/board/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/board/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/board/"/>
@@ -18,7 +18,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/dictionary/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/dictionary/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/dictionary/"/>
@@ -26,7 +26,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/letters/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/letters/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/letters/"/>
@@ -34,7 +34,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/localization/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/localization/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/localization/"/>
@@ -42,7 +42,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/rules/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/rules/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/rules/"/>
@@ -50,7 +50,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/timecontrol/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/timecontrol/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/timecontrol/"/>
@@ -58,7 +58,7 @@
     </url>
     <url>
         <loc>Noneconfiguration/wordcheckmode/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/wordcheckmode/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/wordcheckmode/"/>
@@ -66,7 +66,7 @@
     </url>
     <url>
         <loc>Nonegameplay/gameplay/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/gameplay/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/gameplay/"/>
@@ -74,7 +74,7 @@
     </url>
     <url>
         <loc>Nonegameplay/network/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/network/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/network/"/>
@@ -82,7 +82,7 @@
     </url>
     <url>
         <loc>Nonegameplay/ui/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/ui/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/ui/"/>
@@ -90,7 +90,7 @@
     </url>
     <url>
         <loc>Nonegameplay/variants/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/variants/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/variants/"/>
@@ -98,7 +98,7 @@
     </url>
     <url>
         <loc>Nonegameplay/wordsearch/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/wordsearch/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/wordsearch/"/>
@@ -106,7 +106,7 @@
     </url>
     <url>
         <loc>Noneinstallation/setup/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneinstallation/setup/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/installation/setup/"/>
@@ -114,7 +114,7 @@
     </url>
     <url>
         <loc>Nonede/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/"/>
         <xhtml:link rel="alternate" hreflang="en" href="None"/>
@@ -122,7 +122,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/board/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/board/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/board/"/>
@@ -130,7 +130,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/dictionary/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/dictionary/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/dictionary/"/>
@@ -138,7 +138,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/letters/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/letters/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/letters/"/>
@@ -146,7 +146,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/localization/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/localization/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/localization/"/>
@@ -154,7 +154,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/rules/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/rules/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/rules/"/>
@@ -162,7 +162,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/timecontrol/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/timecontrol/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/timecontrol/"/>
@@ -170,7 +170,7 @@
     </url>
     <url>
         <loc>Nonede/configuration/wordcheckmode/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/wordcheckmode/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneconfiguration/wordcheckmode/"/>
@@ -178,7 +178,7 @@
     </url>
     <url>
         <loc>Nonede/gameplay/gameplay/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/gameplay/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/gameplay/"/>
@@ -186,7 +186,7 @@
     </url>
     <url>
         <loc>Nonede/gameplay/network/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/network/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/network/"/>
@@ -194,7 +194,7 @@
     </url>
     <url>
         <loc>Nonede/gameplay/ui/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/ui/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/ui/"/>
@@ -202,7 +202,7 @@
     </url>
     <url>
         <loc>Nonede/gameplay/variants/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/variants/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/variants/"/>
@@ -210,7 +210,7 @@
     </url>
     <url>
         <loc>Nonede/gameplay/wordsearch/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/wordsearch/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonegameplay/wordsearch/"/>
@@ -218,7 +218,7 @@
     </url>
     <url>
         <loc>Nonede/installation/setup/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/installation/setup/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneinstallation/setup/"/>
@@ -226,7 +226,7 @@
     </url>
     <url>
         <loc>Nonefr/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/"/>
@@ -234,7 +234,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/board/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/board/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/board/"/>
@@ -242,7 +242,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/dictionary/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/dictionary/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/dictionary/"/>
@@ -250,7 +250,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/letters/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/letters/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/letters/"/>
@@ -258,7 +258,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/localization/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/localization/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/localization/"/>
@@ -266,7 +266,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/rules/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/rules/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/rules/"/>
@@ -274,7 +274,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/timecontrol/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/timecontrol/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/timecontrol/"/>
@@ -282,7 +282,7 @@
     </url>
     <url>
         <loc>Nonefr/configuration/wordcheckmode/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/configuration/wordcheckmode/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/configuration/wordcheckmode/"/>
@@ -290,7 +290,7 @@
     </url>
     <url>
         <loc>Nonefr/gameplay/gameplay/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/gameplay/gameplay/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/gameplay/"/>
@@ -298,7 +298,7 @@
     </url>
     <url>
         <loc>Nonefr/gameplay/network/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/gameplay/network/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/network/"/>
@@ -306,7 +306,7 @@
     </url>
     <url>
         <loc>Nonefr/gameplay/ui/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/gameplay/ui/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/ui/"/>
@@ -314,7 +314,7 @@
     </url>
     <url>
         <loc>Nonefr/gameplay/variants/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/gameplay/variants/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/variants/"/>
@@ -322,7 +322,7 @@
     </url>
     <url>
         <loc>Nonefr/gameplay/wordsearch/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/gameplay/wordsearch/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/gameplay/wordsearch/"/>
@@ -330,7 +330,7 @@
     </url>
     <url>
         <loc>Nonefr/installation/setup/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="Nonefr/installation/setup/"/>
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/installation/setup/"/>
