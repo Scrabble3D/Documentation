@@ -683,10 +683,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#no-limit" class="md-nav__link">
+  <a href="#time-control_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        No Limit
+        Time Control
       
     </span>
   </a>
@@ -694,29 +694,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#per-move" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Per Move
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#per-game" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Per Game
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Per Game">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#penalty" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -724,11 +701,6 @@
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -859,10 +831,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#no-limit" class="md-nav__link">
+  <a href="#time-control_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        No Limit
+        Time Control
       
     </span>
   </a>
@@ -870,29 +842,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#per-move" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Per Move
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#per-game" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Per Game
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Per Game">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#penalty" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -900,11 +849,6 @@
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -928,21 +872,16 @@
 <h1 id="time-control">Time Control</h1>
 <p><img alt="Main page" src="../../assets/config_timecontrol.png" />
 A couple of modes for time control are available in Scrabble3D. In case of limit per game you can choose as well how to proceed after timeout.</p>
+<h2 id="time-control_1">Time Control</h2>
 <p>All specification is done in hours:minutes:seconds (hh:mm:ss). Changes will be applied to the next game. </p>
-<h2 id="no-limit">No Limit</h2>
-<p>Select the "No Limit" option if you do not want to have any limitation how much time a move or the total game may take.</p>
-<h2 id="per-move">Per Move</h2>
-<p>If you decide to limit the time per move, each player has only as much time per move as specified. If a player runs out of time, the move is finished with the currently placed tiles. In this case you cannot correct the move even if the word check mode is <a href="../wordcheckmode/#takeback">Takeback</a>. Misplaced tiles as well as unknown words lead to an invalid move. </p>
-<h2 id="per-game">Per Game</h2>
-<p>With a limitation per game, you define the maximum time of the game. <span style="color:red"> The value applies to the total time, that means it is equally split over players.</span> For instance, if you run a game with two players and set the limit to 02:00:00 (two hours), every player will have up to one hour to play. </p>
-<h3 id="penalty">Penalty</h3>
+<p><strong>No Limit:</strong> Select the "No Limit" option if you do not want to have any limitation how much time a move or the total game may take.</p>
+<p><strong>Per Move:</strong> If you decide to limit the time per move, each player has only as much time per move as specified. If a player runs out of time, the move is finished with the currently placed tiles. In this case you cannot correct the move even if the word check mode is <a href="../wordcheckmode/#takeback">Takeback</a>. Misplaced tiles as well as unknown words lead to an invalid move. </p>
+<p><strong>Per Game:</strong> With a limitation per game, you define the maximum time of the game. The <em>value applies to the total time</em>, that means it is equally split over players. For instance, if you run a game with two players and set the limit to 02:00:00 (two hours), every player will have up to one hour to play. </p>
+<h2 id="penalty">Penalty</h2>
 <p>In case of limitation per move the next player function is executed automatically on a time out. Thereby the move is finished and placed tiles are checked for validity. For a limitation per game some options are available: </p>
-<p><strong>Game ends on timeout</strong></p>
-<p>The player who has run out of time will 'pass' automatically. She will be asked in polls, but cannot place or exchange tiles. However, the auto pass function works in asynchronous games only when the player loads the game. </p>
-<p><strong>Penalty on timeout</strong></p>
-<p>Some tournament rules stipulate a penalty in form of deducted points for every minute. Of course this feature is only available if the player has enough points. Furthermore it is often limited to a certain number of repeated time-outs. Otherwise the auto pass function comes into play. The game applies the penalty automatically, you will get just a short information. The British and American tournament rules allow up to 10 additional minutes, every one costs 10 points. </p>
-<p><strong>Game lost after final time out</strong></p>
-<p>You can decide whether or not a player who runs finally out of time can still win the game if she has gathered a high scoring, or if she forfeits the game. If you check this option (which is the standard in English tournaments), and the 10 additional minutes are expired, the score is zeroed. And of course this player will auto pass now. </p>
+<p><strong>Game ends on timeout:</strong> The player who has run out of time will 'pass' automatically. She will be asked in polls, but cannot place or exchange tiles. However, the auto pass function works in asynchronous games only when the player loads the game. </p>
+<p><strong>Penalty on timeout:</strong> Some tournament rules stipulate a penalty in form of deducted points for every minute. Of course this feature is only available if the player has enough points. Furthermore it is often limited to a certain number of repeated time-outs. Otherwise the auto pass function comes into play. The game applies the penalty automatically, you will get just a short information. The British and American tournament rules allow up to 10 additional minutes, every one costs 10 points. </p>
+<p><strong>Game lost after final time out:</strong> You can decide whether or not a player who runs finally out of time can still win the game if she has gathered a high scoring, or if she forfeits the game. If you check this option (which is the standard in English tournaments), and the 10 additional minutes are expired, the score is zeroed. And of course this player will auto pass now. </p>
 
 
 
